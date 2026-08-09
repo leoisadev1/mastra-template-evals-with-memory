@@ -1,0 +1,6 @@
+# Settings only — this is NOT a monorepo. pnpm 10+ reads install settings from this file
+# (the `pnpm` field in package.json is no longer read).
+
+# Native modules whose install scripts must run.
+onlyBuiltDependencies:
+  - esbuild
